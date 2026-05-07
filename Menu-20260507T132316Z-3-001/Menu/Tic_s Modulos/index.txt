@@ -1,0 +1,12 @@
+<html>
+<frameset rows="50%,50%">
+<farme src="Encabeza.html
+name="superior">
+<farme src="Inicio.html"
+name="inferior">
+</frameset>
+<nofarmes>
+no soporta farme set
+</nofarmes>
+</html>
+
